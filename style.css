@@ -75,12 +75,23 @@ section { scroll-margin-top: 64px; }
   border: 1px solid var(--line);
 }
 
-/* Privacy notice */
-.privacy { padding: 8px 0 32px; }
-.privacy h2 { font-size: 1.8em; margin: 40px 0 4px; }
-.privacy h3 { font-size: 1.15em; margin: 28px 0 6px; }
-.privacy .meta { color: var(--muted); margin: 0 0 20px; }
-.privacy ul { padding-left: 1.2em; }
+/* Each app's own privacy notice, inside its card */
+.app-privacy {
+  scroll-margin-top: 64px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 0.95em;
+}
+.app-privacy h3 { font-size: 1.25em; margin: 0 0 2px; }
+.app-privacy h4 { font-size: 1em; margin: 18px 0 4px; }
+.app-privacy p { margin: 0 0 8px; }
+.app-privacy .meta { color: var(--muted); margin: 0 0 8px; }
+.app-privacy ul { padding-left: 1.2em; margin: 0 0 8px; }
+
+/* Contact and support */
+.contact { padding: 8px 0 32px; }
+.contact h2 { font-size: 1.8em; margin: 40px 0 8px; }
 
 footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); text-align: center; font-size: 0.9em; }
 
