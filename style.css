@@ -67,6 +67,10 @@ section { scroll-margin-top: 64px; }
   border: 1px solid var(--line); border-radius: 999px;
   padding: 3px 12px; font-size: 0.9em; color: var(--muted);
 }
+/* Official Apple badge: unmodified artwork, 40px minimum height,
+   clear space of one quarter of the badge height (10px) on every side */
+.app-store-badge { display: inline-block; margin: 10px; margin-left: 0; line-height: 0; }
+.app-store-badge img { display: block; height: 40px; width: auto; }
 .links { display: flex; flex-wrap: wrap; gap: 16px; font-weight: 600; }
 .shots { display: flex; gap: 12px; }
 .shots img {
@@ -94,6 +98,8 @@ section { scroll-margin-top: 64px; }
 .contact h2 { font-size: 1.8em; margin: 40px 0 8px; }
 
 footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); text-align: center; font-size: 0.9em; }
+footer p { margin: 0 0 6px; }
+footer .legal { font-size: 0.85em; }
 
 @media (max-width: 700px) {
   header { padding-top: 40px; }
